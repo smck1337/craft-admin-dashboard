@@ -1,0 +1,62 @@
+/*
+ * This file is the compiled output for Tailwind CSS.
+ *
+ * NOTE: To generate this, you would run:
+ * npx tailwindcss -i ./src/input.css -o ./assets/css/admin-style.css
+ */
+
+/* Minimal Tailwind base styles (for Cursor to generate) */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * WordPress Admin UI Overrides
+ * This is critical for the Heygen-style layout!
+ */
+
+/* Set a light gray background for the whole content area */
+body.wp-admin.index-php #wpcontent {
+    background-color: #f7f8fa; /* A very light, clean gray */
+}
+
+/* Hide the default "Dashboard" H1 */
+body.index-php h1.wp-heading-inline {
+    display: none;
+}
+
+/* Reset the main dashboard area */
+#dashboard-widgets-wrap {
+    padding: 0 !important;
+}
+
+/* Make our new widget containers full-width */
+#dashboard-widgets.wp-dashboard {
+    /* Remove default box shadows and borders */
+    border: none !important;
+    box-shadow: none !important;
+    background: transparent !important;
+}
+
+/* Force our widget containers to be 100% wide */
+#dashboard-widgets #postbox-container-1 {
+    width: 100% !important;
+}
+
+/* Remove default WP styling from our new widgets */
+#dashboard-widgets .postbox {
+    background: none !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+/* Remove the default WP widget title bar */
+#dashboard-widgets .postbox .hndle {
+    display: none;
+}
+
+/* Ensure the content area of our widget is clean */
+#dashboard-widgets .postbox .inside {
+    padding: 0 !important;
+    margin: 0 !important;
+}
